@@ -37,7 +37,6 @@
         }
         .card-title { font-size: 1.6rem; color: #1e4a2d; text-align: center; border-bottom: 3px dashed #a8c9a8; padding-bottom: 10px; margin-bottom: 16px; }
 
-        /* 封面 */
         .cover-card {
             background: #fffef7; border-radius: 48px; padding: 30px 24px; border: 4px solid #4c7a4c;
             text-align: center; max-width: 780px; margin:0 auto;
@@ -52,7 +51,6 @@
         .cover-box li { color: #2d4a2d; margin: 4px 0; font-size: 1rem; }
         .cover-box li strong { color: #1e4a2d; }
 
-        /* 通用组件 */
         .flex-center { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 12px; }
         .input-sm {
             width: 50px; text-align: center; font-size: 1.2rem; font-weight: bold;
@@ -99,7 +97,6 @@
         .feedback-box.info { background: #fff3cd; color: #856404; }
         .feedback-box.hint { background: #d6eaf8; color: #1a5276; }
 
-        /* 可视化方块 */
         .vis-area {
             display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;
             background: #f8f5ef; border-radius: 20px; padding: 14px 12px;
@@ -117,7 +114,6 @@
         .v-block.green { background: #6bbf7a; }
         .v-block.gray { background: #d1d5db; }
 
-        /* 生活卡片（只展示比，不计算） */
         .life-grid {
             display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; margin: 12px 0;
         }
@@ -130,7 +126,6 @@
         .life-desc { color: #3d5a3d; font-size: 0.9rem; line-height: 1.5; text-align: left; margin-top: 6px; }
         .life-desc .hl { color: #c47d2a; font-weight: bold; }
 
-        /* 挑战赛外部链接样式 */
         .challenge-card {
             text-align: center;
             padding: 30px 20px;
@@ -156,6 +151,105 @@
             background: #e6a03a;
         }
 
+        /* ====== 认识比：弯弯箭头 + 中间除数 ====== */
+        .ratio-explorer {
+            background: #fcf5e7;
+            border-radius: 32px;
+            padding: 25px 20px;
+            margin: 12px 0;
+            border: 2px solid #e0d4c3;
+            max-width: 480px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .ratio-explorer .top-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            font-size: 2rem;
+            font-weight: bold;
+            color: #1e4a2d;
+            padding: 6px 0;
+        }
+        .ratio-explorer .arrow-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 0;
+        }
+        .ratio-explorer .arrow-row .arrow-svg {
+            width: 60px;
+            height: 40px;
+            flex-shrink: 0;
+        }
+        .ratio-explorer .arrow-row .arrow-svg svg {
+            width: 100%;
+            height: 100%;
+            overflow: visible;
+        }
+        .ratio-explorer .arrow-row .divisor-box {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: white;
+            padding: 4px 16px 4px 12px;
+            border-radius: 40px;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #4c7a4c;
+        }
+        .ratio-explorer .arrow-row .divisor-box input {
+            width: 55px;
+            text-align: center;
+            font-size: 1.4rem;
+            font-weight: bold;
+            border: none;
+            border-bottom: 2px solid #4c7a4c;
+            background: transparent;
+            outline: none;
+        }
+        .ratio-explorer .bottom-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            font-size: 2rem;
+            font-weight: bold;
+            color: #c47d2a;
+            padding: 6px 0;
+            border-top: 2px dashed #b8c9ae;
+            margin-top: 6px;
+            padding-top: 12px;
+        }
+        .ratio-explorer .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 14px;
+            flex-wrap: wrap;
+        }
+        .ratio-explorer .history-box {
+            background: #fffbf5;
+            border-radius: 20px;
+            padding: 8px 14px;
+            margin: 10px 0 4px 0;
+            font-size: 0.95rem;
+            color: #2d4a2d;
+            border: 1px dashed #b8c9ae;
+            min-height: 32px;
+            text-align: center;
+        }
+        .ratio-explorer .history-box .step-item {
+            display: inline-block;
+            margin: 2px 4px;
+            background: #d6eaf8;
+            padding: 2px 10px;
+            border-radius: 16px;
+        }
+
         @media (max-width: 640px) {
             .header h1 { font-size: 1.4rem; }
             .tab-btn { font-size: 0.75rem; padding: 6px 12px; }
@@ -163,6 +257,11 @@
             .input-sm, .input-md { width: 44px; font-size: 1rem; }
             .card { padding: 14px 12px; }
             .life-card { min-width: 130px; }
+            .ratio-explorer .top-row,
+            .ratio-explorer .bottom-row { font-size: 1.4rem; gap: 6px; }
+            .ratio-explorer .arrow-row .arrow-svg { width: 40px; height: 30px; }
+            .ratio-explorer .arrow-row .divisor-box { font-size: 1.2rem; padding: 2px 10px 2px 8px; }
+            .ratio-explorer .arrow-row .divisor-box input { width: 45px; font-size: 1.2rem; }
         }
         @media print {
             body { background: #fff !important; padding: 10px; }
@@ -178,13 +277,12 @@
     <div class="header">
         <div style="font-size:2rem;">📐 🧮 📐</div>
         <h1>📐 比 · 六年级互动课</h1>
-        <div class="sub">7.2 比 ｜ 只聚焦比的意义、比值与最简比</div>
+        <div class="sub">7.2 比 ｜ 认识比 & 最简比</div>
     </div>
 
     <div class="page-tabs">
         <button class="tab-btn active" data-page="page0">📖 导学</button>
         <button class="tab-btn" data-page="page1">🔍 认识比</button>
-        <button class="tab-btn" data-page="page2">🧮 求比值</button>
         <button class="tab-btn" data-page="page3">⚖️ 最简比</button>
         <button class="tab-btn" data-page="page5">🏆 挑战赛</button>
         <button class="tab-btn" data-page="page6">🏠 生活中的比</button>
@@ -207,41 +305,91 @@
                     <li><strong>比</strong> 表示两个数量之间的倍数关系。</li>
                     <li><strong>前项 : 后项</strong> → 比值 = 前项 ÷ 后项</li>
                     <li><strong>最简比</strong>：前项和后项只有公因数1。</li>
+                    <li><strong>化简方法</strong>：前项和后项同时除以它们的最大公因数。</li>
                 </ul>
             </div>
             <div class="cover-box" style="background:#fce8d5;">
                 <h3>📌 口诀</h3>
                 <ul>
-                    <li>“前后项，同乘同除值不变；化简比，除以最大公因数。”</li>
+                    <li>“前后项，同除同乘值不变；化简比，除以最大公因数。”</li>
                 </ul>
             </div>
         </div>
     </div>
 
-    <!-- ========== 第1页：认识比 ========== -->
+    <!-- ========== 第1页：认识比（弯弯箭头+除数） ========== -->
     <div id="page1" class="page">
         <div class="card">
-            <div class="card-title">🔍 认识比</div>
+            <div class="card-title">🔍 认识比 · 除法化简</div>
             <div style="max-width:700px; margin:0 auto;">
                 <div style="background:#f0f7ec; border-radius:28px; padding:14px 18px; text-align:center;">
-                    <div style="font-size:1.1rem; color:#2d4a2d;">📖 比表示两个数量之间的 <strong>倍数关系</strong></div>
-                    <div style="font-size:2.4rem; font-weight:bold; color:#1e4a2d; margin:6px 0;">
-                        <span style="color:#c47d2a;">3</span> : <span style="color:#c47d2a;">2</span>
-                    </div>
-                    <div style="font-size:1rem; color:#3d5a3d;">读作：<strong>3 比 2</strong> &nbsp;|&nbsp; 前项 <span style="color:#c47d2a;">3</span> ，后项 <span style="color:#c47d2a;">2</span></div>
+                    <div style="font-size:1.1rem; color:#2d4a2d;">📖 比的前项和后项同时除以同一个数，比值不变。</div>
+                    <div style="font-size:1.3rem; color:#1e4a2d; margin-top:4px;">例如：<strong>6 : 4</strong> 除以 2 得到 <strong>3 : 2</strong></div>
                 </div>
 
-                <!-- 可视化 -->
-                <div class="vis-area">
+                <!-- 弯弯箭头 + 中间除数 -->
+                <div class="ratio-explorer" id="ratioExplorer">
+                    <!-- 第一行：当前比 -->
+                    <div class="top-row" id="displayRatio">
+                        <span>6</span> <span>:</span> <span>4</span>
+                    </div>
+
+                    <!-- 第二行：弯弯箭头 + 除数 -->
+                    <div class="arrow-row">
+                        <!-- 左箭头（弯弯的） -->
+                        <span class="arrow-svg">
+                            <svg viewBox="0 0 60 40">
+                                <path d="M 50 10 C 20 12 10 20 5 30" stroke="#4c7a4c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                                <polygon points="2,28 5,35 12,28" fill="#4c7a4c"/>
+                            </svg>
+                        </span>
+
+                        <!-- 中间除数 -->
+                        <span class="divisor-box">
+                            <span>÷</span>
+                            <input type="number" id="stepDivisor" value="2" min="1" step="1">
+                        </span>
+
+                        <!-- 右箭头（弯弯的） -->
+                        <span class="arrow-svg">
+                            <svg viewBox="0 0 60 40">
+                                <path d="M 10 10 C 40 12 50 20 55 30" stroke="#4c7a4c" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                                <polygon points="58,28 55,35 48,28" fill="#4c7a4c"/>
+                            </svg>
+                        </span>
+                    </div>
+
+                    <!-- 第三行：结果比 -->
+                    <div class="bottom-row" id="resultRatio">
+                        <span>3</span> <span>:</span> <span>2</span>
+                    </div>
+
+                    <!-- 历史记录 -->
+                    <div class="history-box" id="stepHistory">
+                        📝 步骤：<span style="color:#4c7a4c;">输入除数，点击「验证答案」</span>
+                    </div>
+
+                    <!-- 按钮组 -->
+                    <div class="btn-group">
+                        <button class="btn-primary" onclick="checkStepAnswer()">✔️ 验证答案</button>
+                        <button class="btn-secondary" onclick="resetStepBox()">🔄 重置</button>
+                        <button class="btn-success" onclick="randomStepRatio()">🎲 随机新比</button>
+                    </div>
+
+                    <div class="feedback-box" id="stepFeedback">💡 输入一个能整除的除数（如2），然后点击验证。</div>
+                </div>
+
+                <!-- 可视化方块 -->
+                <div class="vis-area" id="introVisArea">
                     <div class="vis-col">
-                        <div class="label">👦 男生 (前项)</div>
+                        <div class="label">👦 前项</div>
                         <div class="vis-row" id="introLeft"></div>
-                        <div class="label" style="color:#5b9bd5;">3 人</div>
+                        <div class="label" id="introLeftLabel" style="color:#5b9bd5;">6</div>
                     </div>
                     <div class="vis-col">
-                        <div class="label">👧 女生 (后项)</div>
+                        <div class="label">👧 后项</div>
                         <div class="vis-row" id="introRight"></div>
-                        <div class="label" style="color:#f7a55a;">2 人</div>
+                        <div class="label" id="introRightLabel" style="color:#f7a55a;">4</div>
                     </div>
                 </div>
 
@@ -261,36 +409,6 @@
         </div>
     </div>
 
-    <!-- ========== 第2页：求比值 ========== -->
-    <div id="page2" class="page">
-        <div class="card">
-            <div class="card-title">🧮 求比值</div>
-            <div style="max-width:700px; margin:0 auto;">
-                <div style="background:#fce8d5; border-radius:28px; padding:14px 18px; text-align:center;">
-                    <div style="font-size:1.1rem; font-weight:bold; color:#1e4a2d;">比值 = 前项 ÷ 后项</div>
-                    <div style="color:#2d4a2d; margin-top:4px;">例如：<strong>6 : 3</strong> 的比值 = 6 ÷ 3 = <strong style="color:#c47d2a;">2</strong></div>
-                </div>
-
-                <div style="background:#f8f5ef; border-radius:28px; padding:16px 18px; margin-top:12px;">
-                    <div style="font-weight:bold; color:#1e4a2d; text-align:center; margin-bottom:10px;">✏️ 求下面各比的比值</div>
-                    <div style="text-align:center; font-size:1.8rem; font-weight:bold; color:#1e4a2d; padding:8px 0;">
-                        <span id="ratioA">8</span> : <span id="ratioB">4</span>
-                    </div>
-                    <div class="flex-center">
-                        <span style="font-size:1.1rem;">比值 = </span>
-                        <input type="text" id="ratioInput" class="input-md" placeholder="?">
-                        <button class="btn-primary" onclick="checkRatio()">✔️ 验证</button>
-                        <button class="btn-secondary" onclick="nextRatio()">➡️ 下一题</button>
-                    </div>
-                    <div class="feedback-box" id="ratioFeedback">💡 输入比值（小数或分数，如 1.5 或 3/2）</div>
-                    <div style="text-align:center; margin-top:10px; font-size:0.9rem; color:#5a6b52;">
-                        第 <span id="ratioIdx">1</span> / <span id="ratioTotal">6</span> 题
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
     <!-- ========== 第3页：最简比 ========== -->
     <div id="page3" class="page">
         <div class="card">
@@ -301,7 +419,6 @@
                     <div style="color:#1a5276; margin-top:4px;">例如：<strong>12 : 8</strong> → 同时除以4 → <strong>3 : 2</strong></div>
                 </div>
 
-                <!-- 化简练习 -->
                 <div style="background:#f8f5ef; border-radius:28px; padding:16px 18px; margin-top:12px;">
                     <div style="font-weight:bold; color:#1e4a2d; text-align:center;">✏️ 化简比（找出最简整数比）</div>
                     <div style="display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap; margin:8px 0; font-size:1.2rem;">
@@ -314,31 +431,46 @@
                     <div class="feedback-box" id="simpFeedback">💡 输入最简整数比，如 "3:2"</div>
                 </div>
 
-                <!-- 探索：同时乘除 -->
-                <div style="background:#f0f7ec; border-radius:28px; padding:16px 18px; margin-top:12px;">
-                    <div style="font-weight:bold; color:#1e4a2d; text-align:center;">🔎 探索：比值不变</div>
-                    <div class="flex-center" style="font-size:1.3rem;">
-                        <span><input type="number" id="propA" class="input-sm" value="3" min="1"></span>
-                        <span>:</span>
-                        <span><input type="number" id="propB" class="input-sm" value="2" min="1"></span>
-                        <span style="font-size:1rem;">同时 × </span>
-                        <input type="number" id="propM" class="input-sm" value="2" min="1">
-                        <span style="font-size:1.2rem;">=</span>
-                        <span id="propResA" style="font-weight:bold; color:#c47d2a;">6</span>
-                        <span>:</span>
-                        <span id="propResB" style="font-weight:bold; color:#c47d2a;">4</span>
+                <!-- 逐步化简（质数除法） -->
+                <div style="background:#fcf5e7; border-radius:32px; padding:20px 15px; border:2px solid #e0d4c3; margin:10px 0;">
+                    <div style="font-weight:bold; color:#1e4a2d; text-align:center; margin-bottom:10px;">🔎 逐步化简（除以质数，直到最简）</div>
+                    <div style="display:flex; justify-content:center; align-items:center; gap:15px; font-size:2.2rem; font-weight:bold; color:#1e4a2d;">
+                        <span id="stepA">12</span> <span>:</span> <span id="stepB">8</span>
                     </div>
-                    <div class="flex-center">
-                        <button class="btn-primary" onclick="updateProp()">🔄 更新</button>
-                        <button class="btn-secondary" onclick="resetProp()">↩️ 重置</button>
+                    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin:12px 0;" id="stepButtons2">
+                        <button onclick="divideBy(2)" style="font-family:inherit; font-size:1.2rem; font-weight:bold; padding:6px 18px; border:none; border-radius:30px; background:#e8f0e8; color:#1e4a2d; cursor:pointer; box-shadow:0 3px 0 #b8c9ae;">÷ 2</button>
+                        <button onclick="divideBy(3)" style="font-family:inherit; font-size:1.2rem; font-weight:bold; padding:6px 18px; border:none; border-radius:30px; background:#e8f0e8; color:#1e4a2d; cursor:pointer; box-shadow:0 3px 0 #b8c9ae;">÷ 3</button>
+                        <button onclick="divideBy(5)" style="font-family:inherit; font-size:1.2rem; font-weight:bold; padding:6px 18px; border:none; border-radius:30px; background:#e8f0e8; color:#1e4a2d; cursor:pointer; box-shadow:0 3px 0 #b8c9ae;">÷ 5</button>
+                        <button onclick="divideBy(7)" style="font-family:inherit; font-size:1.2rem; font-weight:bold; padding:6px 18px; border:none; border-radius:30px; background:#e8f0e8; color:#1e4a2d; cursor:pointer; box-shadow:0 3px 0 #b8c9ae;">÷ 7</button>
+                        <button onclick="divideBy(11)" style="font-family:inherit; font-size:1.2rem; font-weight:bold; padding:6px 18px; border:none; border-radius:30px; background:#e8f0e8; color:#1e4a2d; cursor:pointer; box-shadow:0 3px 0 #b8c9ae;">÷ 11</button>
+                        <button onclick="divideBy(13)" style="font-family:inherit; font-size:1.2rem; font-weight:bold; padding:6px 18px; border:none; border-radius:30px; background:#e8f0e8; color:#1e4a2d; cursor:pointer; box-shadow:0 3px 0 #b8c9ae;">÷ 13</button>
                     </div>
-                    <div class="feedback-box" id="propFeedback">💡 改数字后点击「更新」观察比值不变</div>
+                    <div style="background:#fffbf5; border-radius:20px; padding:8px 14px; margin:10px 0; font-size:0.95rem; color:#2d4a2d; border:1px dashed #b8c9ae; min-height:30px; text-align:center;" id="stepHistory2">
+                        📝 操作记录：<span style="color:#4c7a4c;">点击按钮开始化简</span>
+                    </div>
+                    <div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:8px;">
+                        <button class="btn-success" onclick="resetStep()">🔄 重置</button>
+                        <button class="btn-secondary" onclick="setNewRatio()">🎲 随机新比</button>
+                    </div>
+                    <div class="feedback-box" id="stepFeedback2">💡 点击质数按钮，尝试除以该数，若能整除则化简一步。</div>
+                    <div class="vis-area" id="stepVisArea">
+                        <div class="vis-col">
+                            <div class="label">前项</div>
+                            <div class="vis-row" id="stepLeftBlocks"></div>
+                            <div class="label" id="stepLeftLabel">12</div>
+                        </div>
+                        <div class="vis-col">
+                            <div class="label">后项</div>
+                            <div class="vis-row" id="stepRightBlocks"></div>
+                            <div class="label" id="stepRightLabel">8</div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- ========== 第5页：闯关挑战（外部链接） ========== -->
+    <!-- ========== 第5页：闯关挑战 ========== -->
     <div id="page5" class="page">
         <div class="card challenge-card">
             <div style="font-size:3rem; margin:20px 0;">🏆</div>
@@ -353,7 +485,7 @@
         </div>
     </div>
 
-    <!-- ========== 第6页：生活中的比（只展示比，不涉及按比例分配） ========== -->
+    <!-- ========== 第6页：生活中的比 ========== -->
     <div id="page6" class="page">
         <div class="card">
             <div class="card-title">🏠 生活中的比</div>
@@ -385,7 +517,7 @@
                     </div>
                 </div>
                 <div style="text-align:center; background:#f0f7ec; border-radius:40px; padding:14px; margin-top:14px;">
-                    <p style="font-weight:bold; color:#1e4a2d;">🌟 核心口诀：比的前后项，同乘同除值不变；化简比，除以最大公因数！</p>
+                    <p style="font-weight:bold; color:#1e4a2d;">🌟 核心口诀：比的前后项，同除同乘值不变；化简比，除以最大公因数！</p>
                 </div>
             </div>
         </div>
@@ -422,11 +554,143 @@
     }
 
     // ========== 第1页：认识比 ==========
-    function initIntro() {
-        renderVis('introLeft', 3, 'blue');
-        renderVis('introRight', 2, 'orange');
+    let currentA = 6, currentB = 4;
+    let stepRecord = [];
+
+    function updateStepBox() {
+        // 更新顶部当前比
+        const topSpans = document.querySelectorAll('#displayRatio span');
+        topSpans[0].textContent = currentA;
+        topSpans[2].textContent = currentB;
+
+        // 更新底部结果比（预览）
+        updatePreview();
+
+        // 更新可视化方块
+        const maxBlocks = 20;
+        const showA = currentA > maxBlocks ? maxBlocks : currentA;
+        const showB = currentB > maxBlocks ? maxBlocks : currentB;
+        renderVis('introLeft', showA, 'blue');
+        renderVis('introRight', showB, 'orange');
+        document.getElementById('introLeftLabel').textContent = currentA;
+        document.getElementById('introRightLabel').textContent = currentB;
+
+        // 更新历史
+        const historyEl = document.getElementById('stepHistory');
+        if (stepRecord.length === 0) {
+            historyEl.innerHTML = '📝 步骤：<span style="color:#4c7a4c;">输入除数，点击「验证答案」</span>';
+        } else {
+            let html = '📝 步骤：';
+            stepRecord.forEach((item) => {
+                html += `<span class="step-item">÷${item.divisor} → ${item.newA}:${item.newB}</span>`;
+            });
+            historyEl.innerHTML = html;
+        }
     }
 
+    function updatePreview() {
+        const d = parseInt(document.getElementById('stepDivisor').value);
+        const resultSpans = document.querySelectorAll('#resultRatio span');
+        if (isNaN(d) || d < 1) {
+            resultSpans[0].textContent = '?';
+            resultSpans[2].textContent = '?';
+            return;
+        }
+        if (currentA % d === 0 && currentB % d === 0) {
+            const na = currentA / d;
+            const nb = currentB / d;
+            resultSpans[0].textContent = na;
+            resultSpans[2].textContent = nb;
+        } else {
+            resultSpans[0].textContent = '?';
+            resultSpans[2].textContent = '?';
+        }
+    }
+
+    // 监听输入变化
+    document.addEventListener('DOMContentLoaded', function() {
+        const input = document.getElementById('stepDivisor');
+        if (input) {
+            input.addEventListener('input', updatePreview);
+        }
+    });
+
+    function checkStepAnswer() {
+        const d = parseInt(document.getElementById('stepDivisor').value);
+        const fb = document.getElementById('stepFeedback');
+        if (isNaN(d) || d < 1) {
+            fb.className = 'feedback-box info';
+            fb.innerHTML = '⚠️ 请输入一个正整数！';
+            return;
+        }
+        if (d === 1) {
+            fb.className = 'feedback-box info';
+            fb.innerHTML = '⚠️ 除以 1 没有变化，请输入 >1 的数。';
+            return;
+        }
+        if (currentA % d !== 0 || currentB % d !== 0) {
+            fb.className = 'feedback-box info';
+            fb.innerHTML = `⚠️ ${currentA} 和 ${currentB} 不能同时被 ${d} 整除，请换一个数。`;
+            playSound('wrong');
+            return;
+        }
+        const na = currentA / d;
+        const nb = currentB / d;
+        // 检查是否有实际变化
+        if (na === currentA && nb === currentB) {
+            fb.className = 'feedback-box info';
+            fb.innerHTML = '⚠️ 除以 1 没有变化，请输入 >1 的数。';
+            return;
+        }
+        stepRecord.push({ divisor: d, newA: na, newB: nb });
+        currentA = na;
+        currentB = nb;
+        document.getElementById('stepDivisor').value = 1;
+        updateStepBox();
+        // 判断是否最简
+        const gcd = (a, b) => b === 0 ? a : gcd(b, a % b);
+        if (gcd(currentA, currentB) === 1) {
+            fb.className = 'feedback-box success';
+            fb.innerHTML = `✅ ${currentA}:${currentB} 已是最简比！🎉`;
+            playSound('correct');
+        } else {
+            fb.className = 'feedback-box hint';
+            fb.innerHTML = `✅ 当前比 ${currentA}:${currentB}，还可以继续化简。`;
+            playSound('correct');
+        }
+        updatePreview();
+    }
+
+    function resetStepBox() {
+        currentA = 6;
+        currentB = 4;
+        stepRecord = [];
+        document.getElementById('stepDivisor').value = 2;
+        document.getElementById('stepFeedback').className = 'feedback-box';
+        document.getElementById('stepFeedback').innerHTML = '💡 输入一个能整除的除数（如2），然后点击验证。';
+        updateStepBox();
+        updatePreview();
+    }
+
+    function randomStepRatio() {
+        const pairs = [
+            [8, 6], [10, 6], [12, 8], [14, 10], [16, 12], [18, 12],
+            [20, 15], [24, 18], [28, 20], [30, 24], [32, 24], [36, 28],
+            [9, 6], [15, 10], [21, 14], [27, 18], [33, 22], [39, 26]
+        ];
+        const pair = pairs[Math.floor(Math.random() * pairs.length)];
+        currentA = pair[0];
+        currentB = pair[1];
+        stepRecord = [];
+        document.getElementById('stepDivisor').value = 2;
+        document.getElementById('stepFeedback').className = 'feedback-box';
+        document.getElementById('stepFeedback').innerHTML = '💡 输入一个能整除的除数（如2），然后点击验证。';
+        updateStepBox();
+        updatePreview();
+        playSound('correct');
+    }
+
+    // ========== 小练习 ==========
     function checkParts() {
         const a = parseInt(document.getElementById('partA').value);
         const b = parseInt(document.getElementById('partB').value);
@@ -445,66 +709,6 @@
             fb.innerText = '❌ 再想想。在 5 : 8 中，前项是 5，后项是 8。';
             playSound('wrong');
         }
-    }
-
-    // ========== 第2页：求比值 ==========
-    const ratioPool = [
-        { a: 8, b: 4, ans: '2' },
-        { a: 6, b: 3, ans: '2' },
-        { a: 10, b: 2, ans: '5' },
-        { a: 15, b: 5, ans: '3' },
-        { a: 12, b: 8, ans: '1.5' },
-        { a: 7, b: 2, ans: '3.5' }
-    ];
-    let ratioIdx = 0;
-
-    function loadRatio() {
-        const q = ratioPool[ratioIdx % ratioPool.length];
-        document.getElementById('ratioA').textContent = q.a;
-        document.getElementById('ratioB').textContent = q.b;
-        document.getElementById('ratioInput').value = '';
-        document.getElementById('ratioFeedback').className = 'feedback-box';
-        document.getElementById('ratioFeedback').innerHTML = '💡 输入比值（小数或分数，如 1.5 或 3/2）';
-        document.getElementById('ratioIdx').textContent = (ratioIdx % ratioPool.length) + 1;
-        document.getElementById('ratioTotal').textContent = ratioPool.length;
-    }
-
-    function checkRatio() {
-        const q = ratioPool[ratioIdx % ratioPool.length];
-        const input = document.getElementById('ratioInput').value.trim();
-        const fb = document.getElementById('ratioFeedback');
-        if (!input) {
-            fb.className = 'feedback-box info';
-            fb.innerHTML = '⚠️ 请先输入比值！';
-            return;
-        }
-        let userVal;
-        if (input.includes('/')) {
-            const parts = input.split('/');
-            userVal = parseFloat(parts[0]) / parseFloat(parts[1]);
-        } else {
-            userVal = parseFloat(input);
-        }
-        if (isNaN(userVal)) {
-            fb.className = 'feedback-box info';
-            fb.innerHTML = '⚠️ 请输入有效的数字（如 2 或 3/2）';
-            return;
-        }
-        const correctVal = parseFloat(q.ans);
-        if (Math.abs(userVal - correctVal) < 0.01) {
-            fb.className = 'feedback-box success';
-            fb.innerHTML = `✅ 完全正确！${q.a} : ${q.b} 的比值 = ${correctVal} 🎉`;
-            playSound('correct');
-        } else {
-            fb.className = 'feedback-box fail';
-            fb.innerHTML = `❌ 再算算。${q.a} ÷ ${q.b} = ${correctVal}`;
-            playSound('wrong');
-        }
-    }
-
-    function nextRatio() {
-        ratioIdx++;
-        loadRatio();
     }
 
     // ========== 第3页：最简比 ==========
@@ -553,37 +757,91 @@
         loadSimp();
     }
 
-    // 探索：同时乘除
-    function updateProp() {
-        const a = parseInt(document.getElementById('propA').value) || 1;
-        const b = parseInt(document.getElementById('propB').value) || 1;
-        const m = parseInt(document.getElementById('propM').value) || 1;
-        if (a < 1) document.getElementById('propA').value = 1;
-        if (b < 1) document.getElementById('propB').value = 1;
-        if (m < 1) document.getElementById('propM').value = 1;
-        const na = a * m, nb = b * m;
-        document.getElementById('propResA').textContent = na;
-        document.getElementById('propResB').textContent = nb;
-        document.getElementById('propFeedback').className = 'feedback-box hint';
-        document.getElementById('propFeedback').innerHTML =
-            `📐 ${a} : ${b}  × ${m}  →  ${na} : ${nb}，比值不变 = ${(a/b).toFixed(2)}`;
-        renderVis('introLeft', na > 12 ? 12 : na, 'blue');
-        renderVis('introRight', nb > 12 ? 12 : nb, 'orange');
+    // ========== 最简比 - 逐步化简 ==========
+    let stepA = 12, stepB = 8;
+    let stepHistory2 = [];
+
+    function updateStepDisplay2() {
+        document.getElementById('stepA').textContent = stepA;
+        document.getElementById('stepB').textContent = stepB;
+        const maxBlocks = 20;
+        const showA = stepA > maxBlocks ? maxBlocks : stepA;
+        const showB = stepB > maxBlocks ? maxBlocks : stepB;
+        renderVis('stepLeftBlocks', showA, 'blue');
+        renderVis('stepRightBlocks', showB, 'orange');
+        document.getElementById('stepLeftLabel').textContent = stepA;
+        document.getElementById('stepRightLabel').textContent = stepB;
+
+        const historyEl = document.getElementById('stepHistory2');
+        if (stepHistory2.length === 0) {
+            historyEl.innerHTML = '📝 操作记录：<span style="color:#4c7a4c;">点击按钮开始化简</span>';
+        } else {
+            let html = '📝 操作记录：';
+            stepHistory2.forEach((item) => {
+                html += `<span class="step-item">÷${item.divisor} → ${item.newA}:${item.newB}</span>`;
+            });
+            historyEl.innerHTML = html;
+        }
+
+        const gcd = (a, b) => b === 0 ? a : gcd(b, a % b);
+        if (gcd(stepA, stepB) === 1) {
+            document.getElementById('stepFeedback2').className = 'feedback-box success';
+            document.getElementById('stepFeedback2').innerHTML = `✅ ${stepA}:${stepB} 已是最简比！🎉`;
+            document.querySelectorAll('#stepButtons2 button').forEach(btn => btn.disabled = true);
+        } else {
+            document.getElementById('stepFeedback2').className = 'feedback-box hint';
+            document.getElementById('stepFeedback2').innerHTML = `💡 当前比为 ${stepA}:${stepB}，还可以继续化简。`;
+            document.querySelectorAll('#stepButtons2 button').forEach(btn => btn.disabled = false);
+        }
     }
 
-    function resetProp() {
-        document.getElementById('propA').value = 3;
-        document.getElementById('propB').value = 2;
-        document.getElementById('propM').value = 2;
-        updateProp();
+    function divideBy(divisor) {
+        if (stepA % divisor !== 0 || stepB % divisor !== 0) {
+            document.getElementById('stepFeedback2').className = 'feedback-box info';
+            document.getElementById('stepFeedback2').innerHTML = `⚠️ ${stepA} 和 ${stepB} 不能同时被 ${divisor} 整除，请尝试其他质数。`;
+            playSound('wrong');
+            return;
+        }
+        const newA = stepA / divisor;
+        const newB = stepB / divisor;
+        stepHistory2.push({ divisor, newA, newB });
+        stepA = newA;
+        stepB = newB;
+        updateStepDisplay2();
+        playSound('correct');
+    }
+
+    function resetStep() {
+        stepA = 12; stepB = 8;
+        stepHistory2 = [];
+        updateStepDisplay2();
+        document.getElementById('stepFeedback2').className = 'feedback-box';
+        document.getElementById('stepFeedback2').innerHTML = '💡 点击质数按钮，尝试除以该数，若能整除则化简一步。';
+        document.querySelectorAll('#stepButtons2 button').forEach(btn => btn.disabled = false);
+    }
+
+    function setNewRatio() {
+        const pairs = [
+            [18, 24], [20, 30], [28, 42], [32, 48], [36, 54], [40, 60],
+            [15, 25], [21, 35], [27, 45], [33, 55], [39, 65], [45, 75],
+            [12, 18], [16, 24], [20, 28], [24, 32], [28, 36], [32, 40]
+        ];
+        const pair = pairs[Math.floor(Math.random() * pairs.length)];
+        stepA = pair[0];
+        stepB = pair[1];
+        stepHistory2 = [];
+        updateStepDisplay2();
+        document.getElementById('stepFeedback2').className = 'feedback-box';
+        document.getElementById('stepFeedback2').innerHTML = '💡 点击质数按钮，尝试除以该数，若能整除则化简一步。';
+        document.querySelectorAll('#stepButtons2 button').forEach(btn => btn.disabled = false);
+        playSound('correct');
     }
 
     // ========== 初始化 ==========
     function init() {
-        initIntro();
-        loadRatio();
+        resetStepBox();
         loadSimp();
-        resetProp();
+        resetStep();
 
         document.querySelectorAll('.tab-btn').forEach(btn => {
             btn.addEventListener('click', function() {
@@ -592,8 +850,8 @@
                 document.getElementById(id).classList.add('active-page');
                 document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
                 this.classList.add('active');
-                if (id === 'page2') loadRatio();
-                if (id === 'page3') { loadSimp(); resetProp(); }
+                if (id === 'page3') { loadSimp(); resetStep(); }
+                if (id === 'page1') { resetStepBox(); }
             });
         });
     }
